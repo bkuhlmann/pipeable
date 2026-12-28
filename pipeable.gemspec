@@ -28,7 +28,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "core", "~> 3.4"
   spec.add_dependency "dry-monads", "~> 1.11"
   spec.add_dependency "marameters", "~> 5.0"
-  spec.add_dependency "refinements", "~> 14.0"
+  spec.add_dependency "refinements", "~> 15.0"
   spec.add_dependency "zeitwerk", "~> 2.8"
 
   spec.extra_rdoc_files = Dir["README*", "LICENSE*"]
